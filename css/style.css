@@ -472,6 +472,7 @@ h3 {
     background: linear-gradient(90deg, rgba(9, 37, 25, .88), rgba(9, 37, 25, .42));
 }
 
+/*bagian aksi kontak*/
 .economy-hero {
     background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1900&q=85");
 }
@@ -1045,4 +1046,48 @@ h3 {
     .eco-spark {
         animation: none;
     }
+}
+
+/* Tampilan khusus form Aksi & Kontak */
+.form-layout:has(.commitment-form) {
+    display: block;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Sembunyikan penjelasan panjang di samping form */
+.form-layout:has(.commitment-form) .form-intro {
+    display: none;
+}
+
+/* Kotak form berwarna */
+.commitment-form {
+    width: 100%;
+    padding: clamp(20px, 4vw, 45px);
+    background: #eaf3e9f3;
+    border: 2px solid #316e39;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(23, 75, 53, 0.15);
+}
+
+/* Judul form */
+.commitment-form h2 {
+    color: #174b35;
+}
+
+/* Kolom nama, email, pilihan dan pesan */
+.commitment-form input:not([type="checkbox"]),
+.commitment-form select,
+.commitment-form textarea {
+    background: #ffffff52;
+    border: 1px solid #8bb994ce;
+    border-radius: 6px;
+}
+
+/* Efek saat kolom diklik */
+.commitment-form input:focus,
+.commitment-form select:focus,
+.commitment-form textarea:focus {
+    border-color: #0a7039;
+    box-shadow: 0 0 0 3px rgba(90, 157, 99, 0.2);
 }
