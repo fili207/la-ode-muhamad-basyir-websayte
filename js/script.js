@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let valid = true;
 
-        if (name.length < 20) {
+        if (name.length < 3 {
             showError("namaError", "Nama minimal 20 karakter.");
             valid = false;
         }
