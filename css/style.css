@@ -1,4 +1,4 @@
-/* EcoLand Indonesia - stylesheet utama */
+/* EcoLand Indonesia - stylesheet utama.bayangan */
 :root {
     --green-950: #123b2b;
     --green-900: #174b35;
@@ -23,7 +23,7 @@ html {
     scroll-behavior: smooth;
 }
 
-/*1.LUR*/
+/*1.menghilangkan jrak luar element*/
 body {
     margin: 0;
     color: var(--ink);
@@ -53,7 +53,7 @@ textarea {
     font: inherit;
 }
 
-
+/*bagian mengatur lebar konten websyte  dan membuat posisis nya berada di tengah halaman*/
 .container {
     width: min(1140px, calc(100% - 48px));
     margin: 0 auto;
